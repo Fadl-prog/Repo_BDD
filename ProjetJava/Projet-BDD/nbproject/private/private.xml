@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/ProduitView.fxml</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/hibernate.cfg.xml</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/entity/HibernateUtil.java</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/entity/Produit.java</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/main/Main.java</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/ProduitViewController.java</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/dao/ProduitDAO.java</file>
+            <file>file:/C:/Users/USER5/Documents/NetBeansProjects/PROJET_HRIMECH/src/service/ProduitService.java</file>
+        </group>
+    </open-files>
+</project-private>
